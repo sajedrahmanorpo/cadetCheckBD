@@ -9,15 +9,21 @@
 <meta property="og:type" content="website" />
 <meta property="og:title" content="CadetCheck BD — ISSB Eligibility Checker" />
 <meta property="og:description" content="Army, Navy, Air Force — one form, three-force officer cadet eligibility check for Bangladesh. বাংলা ও English-এ।" />
+<meta property="og:site_name" content="CadetCheck BD" />
+<meta property="og:locale" content="bn_BD" />
 <meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="CadetCheck BD — ISSB Eligibility Checker" />
+<meta name="twitter:description" content="Army, Navy, Air Force — one form, three-force officer cadet eligibility check for Bangladesh. বাংলা ও English-এ।" />
+<meta name="robots" content="index,follow" />
 <title>CadetCheck BD — ISSB Eligibility Checker</title>
 <meta name="description" content="Army, Navy, Air Force — one form, three-force officer cadet eligibility check for Bangladesh." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=IBM+Plex+Mono:wght@600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
+<a class="skip-link" href="#checker" data-i18n="skipLink">সরাসরি checker-এ যান</a>
 
 <div class="strip"><div class="wrap strip-in">
   <span data-i18n="stripUnofficial">Unofficial checker — সরকারি ওয়েবসাইট নয়</span>
@@ -42,31 +48,32 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
 
   <!-- HERO -->
   <div class="hero">
     <div>
       <p class="hero-kicker" data-i18n="heroKicker">Officer cadet ভর্তি · Army, Navy, Air Force</p>
-      <h1 data-i18n="heroTitle">তিন বাহিনীতে আবেদন করতে পারবেন কিনা, একবারেই জেনে নিন</h1>
-      <p class="lede" data-i18n="heroLede">ISSB-র নিজস্ব কোনো eligibility নেই — শর্ত ঠিক হয় বাহিনী আর কোর্স অনুযায়ী, তাই এক বাহিনীতে হলেও আরেকটায় নাও হতে পারে। নিজের তথ্য দিন; কোনটায় আবেদন করতে পারবেন, কোথায় আটকাচ্ছেন আর ঘাটতিটা ঠিক কতটুকু — তিনটাই আলাদা করে দেখিয়ে দিচ্ছি।</p>
+      <h1 data-i18n="heroTitle">Army, Navy, Air Force — কোথায় আবেদন করতে পারবেন, একবারেই জানুন</h1>
+      <p class="lede" data-i18n="heroLede">একটা ছোট form-এ আপনার বয়স, GPA আর উচ্চতা দিন। তিন বাহিনীর জন্য আলাদা result পাবেন — কোথায় আবেদন করতে পারবেন, কোথায় আটকাচ্ছেন, আর ঘাটতি ঠিক কতটুকু।</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#checker" data-i18n="heroStart">Check শুরু করুন</a>
-        <button class="btn btn-ghost" type="button" id="sampleBtn" data-i18n="heroSample">Sample দিয়ে দেখুন</button>
+        <a class="btn btn-primary" href="#checker" data-i18n="heroStart">নিজের eligibility check করুন</a>
+        <button class="btn btn-ghost" type="button" id="sampleBtn" data-i18n="heroSample">Sample result দেখুন</button>
       </div>
-      <p class="hero-note" data-i18n="heroNote">মিনিট দুয়েক লাগবে। Login নেই, তথ্য এই browser-এর বাইরে কোথাও যায় না।</p>
+      <p class="hero-note" data-i18n="heroNote">মাত্র ২ মিনিট লাগবে · Login লাগবে না · আপনার তথ্য এই browser-এর বাইরে যাবে না</p>
       <div class="hero-meta">
-        <div><b>3</b><span data-i18n="metaForces">বাহিনী, একটাই form</span></div>
-        <div><b>8</b><span data-i18n="metaCriteria">শর্ত প্রতিটি বাহিনীতে</span></div>
-        <div><b>2</b><span data-i18n="metaLangs">ভাষা — বাংলা ও English</span></div>
+        <div><b>1</b><span data-i18n="metaForces">আপনার তথ্য দিন</span></div>
+        <div><b>2</b><span data-i18n="metaCriteria">তিন বাহিনীর result আলাদা করে দেখুন</span></div>
+        <div><b>3</b><span data-i18n="metaLangs">Official site-এ গিয়ে আবেদন করুন</span></div>
       </div>
     </div>
     <aside class="notice" aria-label="Courses">
       <div class="notice-head">
-        <h2 data-i18n="noticeTitle">এখন কোন কোর্সের অবস্থা কী</h2>
-        <span class="notice-date">16 Dec 2026</span>
+        <h2 data-i18n="noticeTitle">কোন কোর্সে এখন আবেদন চলছে?</h2>
+        <span class="notice-date" data-i18n="noticeChecked">যাচাই: 16 Dec 2026</span>
       </div>
       <div id="forceCards"></div>
+      <noscript><p style="padding:16px 0;font-weight:700">এই checker চালাতে JavaScript লাগবে। Official site: join.army.mil.bd · joinnavy.navy.mil.bd · joinairforce.baf.mil.bd</p></noscript>
     </aside>
   </div>
 
@@ -76,54 +83,55 @@
       <span class="sec-no">01</span>
       <div>
         <h2 data-i18n="checkerTitle">আপনার তথ্য দিন</h2>
-        <p data-i18n="checkerSub">তিনটি ছোট ধাপ। যা জানেন না, সেটা আন্দাজে ভরবেন না — বিশেষ করে জন্ম তারিখ আর উচ্চতা, এই দুটোতেই সবচেয়ে বেশি মানুষ আটকায়।</p>
+        <p data-i18n="checkerSub">মাত্র তিনটি ছোট ধাপ। জন্ম তারিখ আর উচ্চতা ঠিকমতো দিন — এই দুটোতেই সবচেয়ে বেশি ভুল হয়।</p>
       </div>
     </div>
 
     <div class="card">
-      <div class="progress" role="tablist" aria-label="Steps">
-        <button type="button" data-step-btn="1" class="current"><span class="bar"></span><span class="p-label" data-i18n="step1Label">ধাপ ১ · ব্যক্তিগত</span></button>
-        <button type="button" data-step-btn="2"><span class="bar"></span><span class="p-label" data-i18n="step2Label">ধাপ ২ · শিক্ষা</span></button>
-        <button type="button" data-step-btn="3"><span class="bar"></span><span class="p-label" data-i18n="step3Label">ধাপ ৩ · শারীরিক</span></button>
+      <div class="progress" role="group" aria-label="Steps">
+        <button type="button" data-step-btn="1" class="current" aria-current="step"><span class="bar"></span><span class="p-label" data-i18n="step1Label">ধাপ ১/৩ · ব্যক্তিগত</span></button>
+        <button type="button" data-step-btn="2"><span class="bar"></span><span class="p-label" data-i18n="step2Label">ধাপ ২/৩ · শিক্ষা</span></button>
+        <button type="button" data-step-btn="3"><span class="bar"></span><span class="p-label" data-i18n="step3Label">ধাপ ৩/৩ · শারীরিক</span></button>
       </div>
 
       <form id="checkForm" novalidate>
         <!-- STEP 1 -->
         <div class="step-panel active" data-step="1">
-          <h3 class="step-title" data-i18n="s1Title">ব্যক্তিগত তথ্য</h3>
-          <p class="step-sub" data-i18n="s1Sub">বয়স প্রতিটি কোর্সের cutoff তারিখ অনুযায়ী হিসাব করা হবে।</p>
+          <h3 class="step-title" id="stepTitle1" tabindex="-1" data-i18n="s1Title">ব্যক্তিগত তথ্য</h3>
+          <p class="step-sub" data-i18n="s1Sub">বয়স আজকের তারিখ ধরে হিসাব হয় না, প্রতিটি কোর্সের cutoff তারিখে হিসাব হয় — সেজন্যই জন্ম তারিখটা লাগছে।</p>
           <div class="grid">
             <div class="field">
               <label for="dob" data-i18n="dobLabel">জন্ম তারিখ</label>
-              <input type="date" id="dob" name="dob" min="1995-01-01" max="2015-12-31" />
-              <span class="hint" data-i18n="dobHint">SSC সার্টিফিকেট অনুযায়ী তারিখ দিন — affidavit গ্রহণযোগ্য নয়।</span>
+              <input type="date" id="dob" name="dob" min="1995-01-01" max="2015-12-31" autocomplete="bday" required aria-describedby="dobHint" />
+              <span class="hint" id="dobHint" data-i18n="dobHint">SSC সার্টিফিকেট দেখে হুবহু বসান। Affidavit দিয়ে বদলানো তারিখ গ্রহণ করা হয় না।</span>
             </div>
             <div class="field">
-              <span class="field-label" data-i18n="genderLabel">লিঙ্গ</span>
-              <div class="seg" data-seg="gender">
+              <span class="field-label" id="lbl-gender" data-i18n="genderLabel">লিঙ্গ</span>
+              <div class="seg" data-seg="gender" role="radiogroup" aria-labelledby="lbl-gender">
                 <label><input type="radio" name="gender" value="male" /><span data-i18n="male">পুরুষ</span></label>
                 <label><input type="radio" name="gender" value="female" /><span data-i18n="female">নারী</span></label>
               </div>
             </div>
             <div class="field">
               <label for="marital" data-i18n="maritalLabel">বৈবাহিক অবস্থা</label>
-              <select id="marital" name="marital">
+              <select id="marital" name="marital" required aria-describedby="maritalHint">
                 <option value="" data-i18n="selectOne">নির্বাচন করুন</option>
                 <option value="unmarried" data-i18n="unmarried">অবিবাহিত</option>
                 <option value="married" data-i18n="married">বিবাহিত</option>
                 <option value="divorced" data-i18n="divorced">তালাকপ্রাপ্ত / বিধবা</option>
               </select>
+              <span class="hint" id="maritalHint" data-i18n="maritalHint">তিন বাহিনীতেই প্রার্থীকে অবিবাহিত হতে হয়।</span>
             </div>
             <div class="field">
-              <span class="field-label" data-i18n="citizenLabel">বাংলাদেশের নাগরিক?</span>
-              <div class="seg" data-seg="citizen">
+              <span class="field-label" id="lbl-citizen" data-i18n="citizenLabel">বাংলাদেশের নাগরিক?</span>
+              <div class="seg" data-seg="citizen" role="radiogroup" aria-labelledby="lbl-citizen">
                 <label><input type="radio" name="citizen" value="yes" /><span data-i18n="yes">হ্যাঁ</span></label>
                 <label><input type="radio" name="citizen" value="no" /><span data-i18n="no">না</span></label>
               </div>
             </div>
             <div class="field full">
-              <span class="field-label" data-i18n="servingLabel">বর্তমানে সশস্ত্র বাহিনীতে কর্মরত?</span>
-              <div class="seg" data-seg="serving">
+              <span class="field-label" id="lbl-serving" data-i18n="servingLabel">বর্তমানে সশস্ত্র বাহিনীতে কর্মরত?</span>
+              <div class="seg" data-seg="serving" role="radiogroup" aria-labelledby="lbl-serving">
                 <label><input type="radio" name="serving" value="no" /><span data-i18n="no">না</span></label>
                 <label><input type="radio" name="serving" value="yes" /><span data-i18n="yes">হ্যাঁ</span></label>
               </div>
@@ -134,12 +142,12 @@
 
         <!-- STEP 2 -->
         <div class="step-panel" data-step="2">
-          <h3 class="step-title" data-i18n="s2Title">শিক্ষাগত যোগ্যতা</h3>
-          <p class="step-sub" data-i18n="s2Sub">SSC ও HSC (বা সমমান) ফলাফল দিন।</p>
+          <h3 class="step-title" id="stepTitle2" tabindex="-1" data-i18n="s2Title">শিক্ষাগত যোগ্যতা</h3>
+          <p class="step-sub" data-i18n="s2Sub">SSC আর HSC-র result mark sheet-এ যেমন আছে, ঠিক তেমনই বসান।</p>
           <div class="grid">
             <div class="field full">
-              <span class="field-label" data-i18n="curriculumLabel">শিক্ষাক্রম</span>
-              <div class="seg" data-seg="curriculum">
+              <span class="field-label" id="lbl-curriculum" data-i18n="curriculumLabel">শিক্ষাক্রম</span>
+              <div class="seg" data-seg="curriculum" role="radiogroup" aria-labelledby="lbl-curriculum">
                 <label><input type="radio" name="curriculum" value="national" checked /><span data-i18n="national">জাতীয় শিক্ষাক্রম (SSC/HSC)</span></label>
                 <label><input type="radio" name="curriculum" value="english" /><span data-i18n="englishMed">English medium (O/A Level)</span></label>
               </div>
@@ -150,7 +158,8 @@
             <div class="grid" style="margin-top:18px">
               <div class="field">
                 <label for="sscGpa" data-i18n="sscLabel">SSC GPA</label>
-                <input type="number" id="sscGpa" name="sscGpa" min="0" max="5" step="0.01" inputmode="decimal" placeholder="4.83" />
+                <input type="number" id="sscGpa" name="sscGpa" min="0" max="5" step="0.01" inputmode="decimal" placeholder="4.83" required aria-describedby="sscHint" />
+                <span class="hint" id="sscHint" data-i18n="gpaHint">Mark sheet-এ যেমন আছে, 0 থেকে 5-এর মধ্যে বসান।</span>
               </div>
               <div class="field">
                 <label for="hscStatus" data-i18n="hscStatusLabel">HSC ফলাফল</label>
@@ -158,10 +167,12 @@
                   <option value="passed" data-i18n="hscPassed">প্রকাশিত হয়েছে</option>
                   <option value="appearing" data-i18n="hscAppearing">পরীক্ষার্থী / ফলাফল বাকি</option>
                 </select>
+                <span class="hint" data-i18n="hscStatusHint">ফলাফল বাকি থাকলে সেটাই বেছে নিন — GPA ছাড়াই বাকি শর্ত check হবে।</span>
               </div>
               <div class="field" id="hscGpaField">
                 <label for="hscGpa" data-i18n="hscLabel">HSC GPA</label>
-                <input type="number" id="hscGpa" name="hscGpa" min="0" max="5" step="0.01" inputmode="decimal" placeholder="4.75" />
+                <input type="number" id="hscGpa" name="hscGpa" min="0" max="5" step="0.01" inputmode="decimal" placeholder="4.75" aria-describedby="hscHint" />
+                <span class="hint" id="hscHint" data-i18n="gpaHint">Mark sheet-এ যেমন আছে, 0 থেকে 5-এর মধ্যে বসান।</span>
               </div>
               <div class="field">
                 <label for="group" data-i18n="groupLabel">বিভাগ (HSC)</label>
@@ -171,17 +182,18 @@
                   <option value="humanities" data-i18n="humanities">মানবিক (Humanities)</option>
                   <option value="business" data-i18n="business">ব্যবসায় শিক্ষা (Business)</option>
                 </select>
+                <span class="hint" data-i18n="groupHint">HSC-তে যে বিভাগে পড়েছেন, সেটা বেছে নিন।</span>
               </div>
               <div class="field full hidden" id="scienceQ1">
-                <span class="field-label" data-i18n="physMathLabel">SSC ও HSC — দুটোতেই Physics ও Maths ছিল?</span>
-                <div class="seg" data-seg="physMath">
+                <span class="field-label" id="lbl-physMath" data-i18n="physMathLabel">SSC ও HSC — দুটোতেই Physics ও Maths ছিল?</span>
+                <div class="seg" data-seg="physMath" role="radiogroup" aria-labelledby="lbl-physMath">
                   <label><input type="radio" name="physMath" value="yes" /><span data-i18n="yes">হ্যাঁ</span></label>
                   <label><input type="radio" name="physMath" value="no" /><span data-i18n="no">না</span></label>
                 </div>
               </div>
               <div class="field full hidden" id="scienceQ2">
-                <span class="field-label" data-i18n="gradeALabel">Physics ও Maths-এ 'A' grade আছে (SSC ও HSC দুটোতেই)?</span>
-                <div class="seg" data-seg="gradeA">
+                <span class="field-label" id="lbl-gradeA" data-i18n="gradeALabel">Physics ও Maths-এ 'A' grade আছে (SSC ও HSC দুটোতেই)?</span>
+                <div class="seg" data-seg="gradeA" role="radiogroup" aria-labelledby="lbl-gradeA">
                   <label><input type="radio" name="gradeA" value="yes" /><span data-i18n="yes">হ্যাঁ</span></label>
                   <label><input type="radio" name="gradeA" value="no" /><span data-i18n="no">না</span></label>
                   <label><input type="radio" name="gradeA" value="unsure" /><span data-i18n="unsure">নিশ্চিত নই</span></label>
@@ -199,13 +211,13 @@
 
         <!-- STEP 3 -->
         <div class="step-panel" data-step="3">
-          <h3 class="step-title" data-i18n="s3Title">শারীরিক তথ্য</h3>
-          <p class="step-sub" data-i18n="s3Sub">যতটা সম্ভব সঠিক মাপ দিন — medical board-এ আবার মাপা হবে।</p>
+          <h3 class="step-title" id="stepTitle3" tabindex="-1" data-i18n="s3Title">শারীরিক তথ্য</h3>
+          <p class="step-sub" data-i18n="s3Sub">পারলে ঠিকমতো মেপে নিন। Medical board-এ আবার মাপা হবে, আর সেটাই চূড়ান্ত।</p>
           <div class="grid">
             <div class="field">
-              <span class="field-label" data-i18n="heightLabel">উচ্চতা</span>
+              <span class="field-label" id="lbl-height" data-i18n="heightLabel">উচ্চতা</span>
               <div>
-                <span class="unit-toggle" role="group" aria-label="Height unit">
+                <span class="unit-toggle" role="group" aria-labelledby="lbl-height">
                   <button type="button" id="unitFt" aria-pressed="true">ft / inch</button>
                   <button type="button" id="unitCm" aria-pressed="false">cm</button>
                 </span>
@@ -213,7 +225,7 @@
               <div class="inline-inputs" id="heightFtInputs">
                 <div class="field">
                   <label for="heightFt" class="hint" data-i18n="feet">Feet</label>
-                  <input type="number" id="heightFt" min="3" max="7" step="1" inputmode="numeric" placeholder="5" />
+                  <input type="number" id="heightFt" min="3" max="7" step="1" inputmode="numeric" placeholder="5" required aria-describedby="heightHint" />
                 </div>
                 <div class="field">
                   <label for="heightIn" class="hint" data-i18n="inch">Inch</label>
@@ -224,22 +236,26 @@
                 <label for="heightCm" class="hint">cm</label>
                 <input type="number" id="heightCm" min="120" max="220" step="0.1" inputmode="decimal" placeholder="170" />
               </div>
+              <span class="hint" id="heightHint" data-i18n="heightHint">খালি পায়ে, দেয়ালের সঙ্গে সোজা হয়ে দাঁড়িয়ে মাপুন।</span>
             </div>
             <div class="field">
               <label for="weight" data-i18n="weightLabel">ওজন (kg)</label>
               <input type="number" id="weight" name="weight" min="30" max="150" step="0.1" inputmode="decimal" placeholder="60" />
+              <span class="hint" data-i18n="weightHint">বাসার scale-এ মাপা ওজনই চলবে।</span>
             </div>
             <div class="field">
               <label for="chestNormal" data-i18n="chestNormalLabel">বুকের মাপ — স্বাভাবিক (inch)</label>
               <input type="number" id="chestNormal" name="chestNormal" min="20" max="50" step="0.1" inputmode="decimal" placeholder="31" />
+              <span class="hint" data-i18n="chestNormalHint">স্বাভাবিকভাবে শ্বাস ছেড়ে, বুক না ফুলিয়ে মাপুন।</span>
             </div>
             <div class="field">
               <label for="chestExpanded" data-i18n="chestExpandedLabel">বুকের মাপ — ফুলিয়ে (inch)</label>
               <input type="number" id="chestExpanded" name="chestExpanded" min="20" max="55" step="0.1" inputmode="decimal" placeholder="33" />
+              <span class="hint" data-i18n="chestExpandedHint">গভীর শ্বাস নিয়ে বুক যতটা পারেন ফুলিয়ে মাপুন। স্বাভাবিক মাপের চেয়ে কমপক্ষে 2 inch বেশি হতে হবে।</span>
             </div>
             <div class="field">
-              <span class="field-label" data-i18n="glassesLabel">চোখে চশমা লাগে?</span>
-              <div class="seg" data-seg="glasses">
+              <span class="field-label" id="lbl-glasses" data-i18n="glassesLabel">চোখে চশমা লাগে?</span>
+              <div class="seg" data-seg="glasses" role="radiogroup" aria-labelledby="lbl-glasses">
                 <label><input type="radio" name="glasses" value="no" /><span data-i18n="no">না</span></label>
                 <label><input type="radio" name="glasses" value="yes" /><span data-i18n="yes">হ্যাঁ</span></label>
               </div>
@@ -252,6 +268,7 @@
                 <option value="worse" data-i18n="eyeWorse">চশমা পরেও 6/6-এর কম</option>
                 <option value="unknown" data-i18n="eyeUnknown">জানি না</option>
               </select>
+              <span class="hint" data-i18n="eyesightHint">নিশ্চিত না হলে “জানি না” বেছে নিন — result-এ বলে দেওয়া হবে কী যাচাই করতে হবে।</span>
             </div>
             <div class="field">
               <label for="issbPrev" data-i18n="issbPrevLabel">আগে ISSB থেকে screened out / rejected হয়েছেন?</label>
@@ -261,10 +278,11 @@
                 <option value="1" data-i18n="issbOnce">একবার</option>
                 <option value="2" data-i18n="issbTwice">দুইবার বা তার বেশি</option>
               </select>
+              <span class="hint" data-i18n="issbPrevHint">আগে কখনো ISSB-তে না গিয়ে থাকলে “কখনো না” বেছে নিন।</span>
             </div>
             <div class="field">
-              <span class="field-label" data-i18n="dismissedLabel">সশস্ত্র বাহিনী / সরকারি চাকরি থেকে বরখাস্ত, বা appeal medical board-এ অযোগ্য ঘোষিত হয়েছেন?</span>
-              <div class="seg" data-seg="dismissed">
+              <span class="field-label" id="lbl-dismissed" data-i18n="dismissedLabel">কখনো বরখাস্ত, বা appeal medical board-এ অযোগ্য ঘোষিত হয়েছেন?</span>
+              <div class="seg" data-seg="dismissed" role="radiogroup" aria-labelledby="lbl-dismissed">
                 <label><input type="radio" name="dismissed" value="no" /><span data-i18n="no">না</span></label>
                 <label><input type="radio" name="dismissed" value="yes" /><span data-i18n="yes">হ্যাঁ</span></label>
               </div>
@@ -275,11 +293,11 @@
         <div class="form-error" id="formError" role="alert"></div>
 
         <div class="form-nav">
-          <button type="button" class="btn btn-ghost hidden" id="backBtn" data-i18n="back">পেছনে</button>
+          <button type="button" class="btn btn-ghost hidden" id="backBtn" data-i18n="back">← পেছনে</button>
           <span class="spacer"></span>
-          <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="reset">Reset</button>
-          <button type="button" class="btn btn-primary" id="nextBtn" data-i18n="next">পরের ধাপ</button>
-          <button type="submit" class="btn btn-primary hidden" id="checkBtn" data-i18n="checkBtn">Eligibility check করুন</button>
+          <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="reset">সব মুছুন</button>
+          <button type="button" class="btn btn-primary" id="nextBtn" data-i18n="next">পরের ধাপ →</button>
+          <button type="submit" class="btn btn-primary hidden" id="checkBtn" data-i18n="checkBtn">আমার result দেখুন</button>
         </div>
       </form>
     </div>
@@ -288,12 +306,12 @@
   <!-- RESULTS -->
   <section id="results" aria-live="polite">
     <div class="sec-head">
-      <span class="sec-no">—</span>
+      <span class="sec-no" aria-hidden="true">✓</span>
       <div><h2 data-i18n="resultTitle">আপনার result</h2></div>
     </div>
     <div class="stale-note" id="staleNote" data-i18n="staleNote">আপনি তথ্য বদলেছেন — নতুন result পেতে আবার check করুন।</div>
     <div class="summary-card">
-      <h2 id="summaryTitle"></h2>
+      <h2 id="summaryTitle" tabindex="-1"></h2>
       <p id="summarySub"></p>
       <p class="input-summary" id="inputSummary"></p>
     </div>
@@ -301,7 +319,7 @@
     <div class="result-actions">
       <button type="button" class="btn btn-primary" id="copyBtn" data-i18n="copyResult">Result copy করুন</button>
       <button type="button" class="btn btn-ghost" id="downloadBtn" data-i18n="downloadResult">Result save করুন (.txt)</button>
-      <button type="button" class="btn btn-ghost" id="editBtn" data-i18n="editInputs">তথ্য বদলান</button>
+      <button type="button" class="btn btn-ghost" id="editBtn" data-i18n="editInputs">তথ্য বদলে আবার check করুন</button>
     </div>
   </section>
 
@@ -347,11 +365,11 @@
       </div>
       <div class="trust-card">
         <h3 data-i18n="disclaimerTitle">Disclaimer</h3>
-        <p data-i18n="disclaimerBody">CadetCheck BD একটি unofficial checker — এটি কোনো সরকারি ওয়েবসাইট নয়। চূড়ান্ত সিদ্ধান্ত official circular, লিখিত পরীক্ষা, ISSB ও medical board অনুযায়ীই হবে। আবেদনের আগে অবশ্যই official circular পড়ুন।</p>
+        <p data-i18n="disclaimerBody">এটি সরকারি ওয়েবসাইট নয়, কাউকে select-ও করতে পারে না। এটা শুধু আপনার তথ্য প্রকাশিত শর্তের সঙ্গে মিলিয়ে দেখায়। বাকিটা লিখিত পরীক্ষা, ISSB আর medical board-এর হাতে — তাই আবেদন আর ফি দেওয়ার আগে official circular নিজে পড়ে নিন।</p>
       </div>
       <div class="trust-card">
         <h3 data-i18n="privacyTitle">Privacy</h3>
-        <p data-i18n="privacyBody">কোনো login বা account নেই। আপনার দেওয়া তথ্য শুধু এই browser-এই হিসাব করা হয় — কোথাও পাঠানো বা সংরক্ষণ করা হয় না।</p>
+        <p data-i18n="privacyBody">Account খোলার কিছু নেই। সব হিসাব এই browser-এই হয়; আপনার তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হয় না। শুধু ভাষার পছন্দটা এই device-এ মনে রাখা হয়।</p>
       </div>
     </div>
   </section>
@@ -363,7 +381,7 @@
 </main>
 
 <div class="sticky-bar">
-  <button type="button" class="btn btn-primary" id="stickyCheck" data-i18n="checkBtn">Eligibility check করুন</button>
+  <button type="button" class="btn btn-primary" id="stickyCheck" data-i18n="stickyCheck">Eligibility check করুন</button>
 </div>
 <div class="toast" id="toast" role="status"></div>
 

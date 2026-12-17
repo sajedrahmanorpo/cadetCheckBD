@@ -3,29 +3,29 @@
 var LANG = "bn";
 var I18N = {
 en:{
-  brandSub:"ISSB Eligibility Checker", navChecker:"Checker", navCompare:"Compare", navSources:"Sources",
+  skipLink:"Skip to the checker", brandSub:"ISSB Eligibility Checker", navChecker:"Checker", navCompare:"Compare", navSources:"Sources",
   stripUnofficial:"Unofficial checker — not a government website", stripChecked:"Criteria checked:",
   stripOpen:"Navy and Air Force applications are open",
   heroKicker:"Officer cadet entry · Army, Navy, Air Force",
-  heroTitle:"Can you apply to all three forces? Find out in one go",
-  heroLede:"ISSB has no eligibility of its own — the conditions are set by each force and course, so you can qualify for one and miss another. Put in your details and we will show, force by force, where you can apply, where you fall short, and by exactly how much.",
-  heroStart:"Start the check", heroSample:"See a sample first",
-  heroNote:"Takes about two minutes. No login, and nothing you type leaves this browser.",
-  metaForces:"forces, one form", metaCriteria:"conditions checked per force", metaLangs:"languages — Bangla & English",
+  heroTitle:"Army, Navy, Air Force — where can you apply? Find out in one go",
+  heroLede:"Fill in one short form — your age, GPA and height. You get a separate result for each force: where you can apply, where you fall short, and by exactly how much.",
+  heroStart:"Check my eligibility", heroSample:"See a sample result",
+  heroNote:"Takes about 2 minutes · No login needed · Your details never leave this browser",
+  metaForces:"Enter your details", metaCriteria:"See a separate result for each force", metaLangs:"Apply on the official site",
   inputSummary:"Your details — born {dob} · SSC {ssc} · HSC {hsc} · height {height} · weight {weight} kg · chest {chest}", hscPendingShort:"result pending",
-  noticeTitle:"Where each course stands",
+  noticeTitle:"Which courses are open now?", noticeChecked:"Checked: 16 Dec 2026", officialSite:"Go to the official site",
   checkerTitle:"Your details",
-  checkerSub:"Three short steps. Don't guess what you don't know — date of birth and height are where most candidates trip up.",
+  checkerSub:"Just three short steps. Get your date of birth and height right — those two cause the most mistakes.",
   resultTitle:"Your result",
-  step1Label:"Step 1 · Personal", step2Label:"Step 2 · Education", step3Label:"Step 3 · Physical",
-  s1Title:"Personal details", s1Sub:"Age is not counted from today — each course counts it on its own cutoff date, which is why we ask for your date of birth.",
+  step1Label:"Step 1 of 3 · Personal", step2Label:"Step 2 of 3 · Education", step3Label:"Step 3 of 3 · Physical",
+  s1Title:"Personal details", s1Sub:"Your age is counted on each course's cutoff date, not from today — that is why we need your date of birth.",
   dobLabel:"Date of birth", dobHint:"Copy it from your SSC certificate. A different date on an affidavit will not be accepted.",
   genderLabel:"Gender", male:"Male", female:"Female",
   maritalLabel:"Marital status", selectOne:"Select one", unmarried:"Unmarried", married:"Married", divorced:"Divorced / widowed",
   citizenLabel:"Bangladeshi citizen?", yes:"Yes", no:"No", unsure:"Not sure",
   servingLabel:"Currently serving in the armed forces?",
   servingHint:"For serving personnel, the Army and Navy age range is 18–23.",
-  s2Title:"Education", s2Sub:"Your SSC and HSC results, exactly as they are on the mark sheets.",
+  s2Title:"Education", s2Sub:"Your SSC and HSC results, exactly as printed on the mark sheets.",
   curriculumLabel:"Curriculum", national:"National curriculum (SSC/HSC)", englishMed:"English medium (O/A Level)",
   sscLabel:"SSC GPA", hscLabel:"HSC GPA", hscStatusLabel:"HSC result",
   hscPassed:"Published", hscAppearing:"Appearing / result pending",
@@ -35,17 +35,17 @@ en:{
   gradeAHint:"Required for Air Force GD(P), GD(N) and technical branches.",
   englishTitle:"Grade-based rules for English medium",
   englishBody:"O/A Level candidates are not judged by GPA — each force sets its own grade requirements. Your result will list each force's grade rules with a “Needs verification” verdict so you can match your own grades.",
-  s3Title:"Physical details", s3Sub:"Measure properly if you can — barefoot for height. The medical board measures again, and their reading is the one that counts.",
+  s3Title:"Physical details", s3Sub:"Measure properly if you can. The medical board will measure again, and their reading is the one that counts.",
   heightLabel:"Height", feet:"Feet", inch:"Inch", weightLabel:"Weight (kg)",
-  chestNormalLabel:"Chest — normal (inch)", chestExpandedLabel:"Chest — expanded (inch)",
+  chestNormalLabel:"Chest — normal (inch)", chestExpandedLabel:"Chest — expanded (inch)", chestNormalHint:"Breathe out normally and measure without puffing your chest.", chestExpandedHint:"Take a deep breath, expand your chest as much as you can, then measure. It must be at least 2 inches more than the normal measurement.",
   glassesLabel:"Do you wear glasses?", eyesightLabel:"Eyesight with glasses",
   eyeCorrected:"6/6 with glasses", eyeWorse:"Below 6/6 even with glasses", eyeUnknown:"Don't know",
   issbPrevLabel:"Previously screened out / rejected at ISSB?",
   issbNever:"Never", issbOnce:"Once", issbTwice:"Twice or more",
-  dismissedLabel:"Dismissed from the armed forces / a government job, or declared unfit by an appeal medical board?",
-  back:"Back", next:"Next step", reset:"Reset", checkBtn:"Check eligibility",
+  dismissedLabel:"Ever dismissed, or declared unfit by an appeal medical board?",
+  back:"← Back", next:"Next step →", reset:"Clear all", checkBtn:"See my result", stickyCheck:"Check eligibility",
   staleNote:"You changed your details — run the check again for an updated result.",
-  copyResult:"Copy result", downloadResult:"Save result (.txt)", editInputs:"Edit details",
+  copyResult:"Copy result", downloadResult:"Save result (.txt)", editInputs:"Change details and check again",
   compareTitle:"The three forces side by side",
   compareSub:"Age, GPA, height — the differences in one place. For the full conditions the official circular is final; this is only for comparing.",
   cmpCriterion:"Criterion",
@@ -58,19 +58,47 @@ en:{
   /* dynamic */
   openBadge:"Open", nextBadge:"Next course", closedBadge:"Closed",
   deadlineOn:"Deadline {date}", daysLeft:"{n} days left", lastDay:"Last day today",
-  closedOn:"Applications closed {date}; showing standard criteria for the next course",
+  closedOn:"Applications closed {date} · checked against the next course's standard criteria",
   armyCourse:"BMA Long Course", navyCourse:"Officer Cadet 2027-B (2nd Group)", afCourse:"96 BAFA Course",
   armyMeta:"Officer Cadet — regular commission",
   navyMeta:"Executive, Engineering, Electrical & Supply branches",
   afMeta:"GD(P), GD(N), Logistics/ATC/ADWC/Meteorology, Admin",
-  errStep:"Please complete the highlighted fields to continue.",
-  errAll:"Some fields are still missing — we took you to the first one.",
+  errStep:"Please complete the highlighted field to continue.",
+  errAll:"One field still needs attention — we took you to it.",
+  errDob:"Please enter your date of birth, exactly as on your SSC certificate.",
+  errGender:"Please select your gender — height and chest limits differ for men and women.",
+  errMarital:"Please select your marital status.",
+  errCitizen:"Please tell us whether you are a Bangladeshi citizen.",
+  errServing:"Please tell us whether you are currently serving in the armed forces.",
+  errSsc:"Please enter your SSC GPA, between 0 and 5 — for example 4.83.",
+  errHsc:"Please enter your HSC GPA, between 0 and 5 — or mark the result as pending above.",
+  errGroup:"Please select your HSC group (Science, Humanities or Business).",
+  errPhysMath:"Please tell us whether you had Physics and Maths in both SSC and HSC.",
+  errGradeA:"Please tell us about your Physics and Maths grades — choose “Not sure” if you do not remember.",
+  errHeight:"Please enter your height — feet and inches, or switch to cm.",
+  errWeight:"Please enter your weight in kg.",
+  errChestNormal:"Please enter your normal chest measurement in inches.",
+  errChestExpanded:"Please enter your expanded chest measurement in inches.",
+  errChestOrder:"Expanded chest cannot be smaller than normal chest — please check the two numbers.",
+  errGlasses:"Please tell us whether you wear glasses.",
+  errEyesight:"Please select your eyesight with glasses — choose “Don’t know” if you are not sure.",
+  errIssbPrev:"Please tell us whether you have been screened out or rejected at ISSB before.",
+  errDismissed:"Please answer the dismissal question — choose “No” if it has never happened.",
+  stPass:"OK", stFail:"Shortfall", stWarn:"To verify", stInfo:"Info",
+  maritalHint:"Candidates must be unmarried in all three forces.",
+  gpaHint:"Copy it from the mark sheet, between 0 and 5.",
+  hscStatusHint:"If the result is still pending, choose that — everything else will still be checked.",
+  groupHint:"The group you studied in HSC.",
+  heightHint:"Barefoot, standing straight against a wall.",
+  weightHint:"A home scale reading is fine.",
+  eyesightHint:"Not sure? Choose “Don’t know” — your result will say what to verify.",
+  issbPrevHint:"Never been to ISSB? Choose “Never”.",
   copied:"Result copied", copyFailed:"Copy failed — use Save instead",
-  summaryEligible:"Eligible in {n} of 3 forces",
-  summaryNone:"Not eligible in any force right now",
+  summaryEligible:"You can apply to {n} of the 3 forces",
+  summaryNone:"You cannot apply to any force right now",
   summarySub:"{e} eligible · {v} to verify · {x} not eligible. Read the card for each force before you decide — and remember the circular and the medical board have the final word.",
-  verdictEligible:"Eligible", verdictNot:"Not eligible", verdictVerify:"Needs verification",
-  applyBtn:"Official portal", applyNext:"Official portal (next course)",
+  verdictEligible:"Eligible — you can apply", verdictNot:"Cannot apply yet", verdictVerify:"One thing to verify",
+  applyBtn:"Apply on the official site", applyNext:"Official site (next course)",
   critAge:"Age", critCitizen:"Citizenship & marital status", critEducation:"Education",
   critHeight:"Height", critWeight:"Weight", critChest:"Chest", critEyes:"Eyesight", critHistory:"ISSB / service history",
   ageOn:"Age on {date} (cutoff): {age}. Required: {range}.",
@@ -143,7 +171,7 @@ en:{
   cmpArmyDeadline:"Next course (98th closed 21 Nov 2026)",
   cmpNavyDeadline:"7 Jan 2027",
   cmpAfDeadline:"6 Apr 2027",
-  adviceEligible:"On paper you meet every published condition. Apply before the deadline, then start on the written test and ISSB preparation — eligibility alone does not get you selected.",
+  adviceEligible:"You meet every published condition. Apply on the official site below before the deadline, then start preparing for the written test and ISSB.",
   adviceVerify:"You are close, but something above needs confirming against the circular before you pay any fee. Check that one point first.",
   adviceNot:"This course is closed to you on the condition marked below. If another force shows eligible, put your effort there instead of waiting on this one.",
   armyAssumed:"Next Army course is not announced yet. Age here is counted assuming you would join on {date} — if the real joining date moves, a borderline age can flip.",
@@ -152,29 +180,29 @@ en:{
   infoNote:"For information"
 },
 bn:{
-  brandSub:"ISSB Eligibility Checker", navChecker:"Checker", navCompare:"তুলনা", navSources:"উৎস",
+  skipLink:"সরাসরি checker-এ যান", brandSub:"ISSB Eligibility Checker", navChecker:"Checker", navCompare:"তুলনা", navSources:"উৎস",
   stripUnofficial:"Unofficial checker — সরকারি ওয়েবসাইট নয়", stripChecked:"Criteria যাচাই:",
   stripOpen:"Navy ও Air Force-এর আবেদন চলছে",
   heroKicker:"Officer cadet ভর্তি · Army, Navy, Air Force",
-  heroTitle:"তিন বাহিনীতে আবেদন করতে পারবেন কিনা, একবারেই জেনে নিন",
-  heroLede:"ISSB-র নিজস্ব কোনো eligibility নেই — শর্ত ঠিক হয় বাহিনী আর কোর্স অনুযায়ী, তাই এক বাহিনীতে হলেও আরেকটায় নাও হতে পারে। নিজের তথ্য দিন; কোনটায় আবেদন করতে পারবেন, কোথায় আটকাচ্ছেন আর ঘাটতিটা ঠিক কতটুকু — তিনটাই আলাদা করে দেখিয়ে দিচ্ছি।",
-  heroStart:"Check শুরু করুন", heroSample:"Sample দিয়ে দেখুন",
-  heroNote:"মিনিট দুয়েক লাগবে। Login নেই, তথ্য এই browser-এর বাইরে কোথাও যায় না।",
-  metaForces:"বাহিনী, একটাই form", metaCriteria:"শর্ত প্রতিটি বাহিনীতে", metaLangs:"ভাষা — বাংলা ও English",
+  heroTitle:"Army, Navy, Air Force — কোথায় আবেদন করতে পারবেন, একবারেই জানুন",
+  heroLede:"একটা ছোট form-এ আপনার বয়স, GPA আর উচ্চতা দিন। তিন বাহিনীর জন্য আলাদা result পাবেন — কোথায় আবেদন করতে পারবেন, কোথায় আটকাচ্ছেন, আর ঘাটতি ঠিক কতটুকু।",
+  heroStart:"নিজের eligibility check করুন", heroSample:"Sample result দেখুন",
+  heroNote:"মাত্র ২ মিনিট লাগবে · Login লাগবে না · আপনার তথ্য এই browser-এর বাইরে যাবে না",
+  metaForces:"আপনার তথ্য দিন", metaCriteria:"তিন বাহিনীর result আলাদা করে দেখুন", metaLangs:"Official site-এ গিয়ে আবেদন করুন",
   inputSummary:"আপনার তথ্য — জন্ম {dob} · SSC {ssc} · HSC {hsc} · উচ্চতা {height} · ওজন {weight} kg · বুকের মাপ {chest}", hscPendingShort:"ফলাফল বাকি",
-  noticeTitle:"এখন কোন কোর্সের অবস্থা কী",
+  noticeTitle:"কোন কোর্সে এখন আবেদন চলছে?", noticeChecked:"যাচাই: 16 Dec 2026", officialSite:"Official site-এ যান",
   checkerTitle:"আপনার তথ্য দিন",
-  checkerSub:"তিনটি ছোট ধাপ। যা জানেন না, সেটা আন্দাজে ভরবেন না — বিশেষ করে জন্ম তারিখ আর উচ্চতা, এই দুটোতেই সবচেয়ে বেশি মানুষ আটকায়।",
+  checkerSub:"মাত্র তিনটি ছোট ধাপ। জন্ম তারিখ আর উচ্চতা ঠিকমতো দিন — এই দুটোতেই সবচেয়ে বেশি ভুল হয়।",
   resultTitle:"আপনার result",
-  step1Label:"ধাপ ১ · ব্যক্তিগত", step2Label:"ধাপ ২ · শিক্ষা", step3Label:"ধাপ ৩ · শারীরিক",
-  s1Title:"ব্যক্তিগত তথ্য", s1Sub:"বয়স আজকের তারিখ ধরে হিসাব হয় না — প্রতিটি কোর্সের নিজের cutoff তারিখে হিসাব হয়। সেজন্যই জন্ম তারিখটা লাগছে।",
+  step1Label:"ধাপ ১/৩ · ব্যক্তিগত", step2Label:"ধাপ ২/৩ · শিক্ষা", step3Label:"ধাপ ৩/৩ · শারীরিক",
+  s1Title:"ব্যক্তিগত তথ্য", s1Sub:"বয়স আজকের তারিখ ধরে হিসাব হয় না, প্রতিটি কোর্সের cutoff তারিখে হিসাব হয় — সেজন্যই জন্ম তারিখটা লাগছে।",
   dobLabel:"জন্ম তারিখ", dobHint:"SSC সার্টিফিকেট দেখে হুবহু বসান। Affidavit দিয়ে বদলানো তারিখ গ্রহণ করা হয় না।",
   genderLabel:"লিঙ্গ", male:"পুরুষ", female:"নারী",
   maritalLabel:"বৈবাহিক অবস্থা", selectOne:"নির্বাচন করুন", unmarried:"অবিবাহিত", married:"বিবাহিত", divorced:"তালাকপ্রাপ্ত / বিধবা",
   citizenLabel:"বাংলাদেশের নাগরিক?", yes:"হ্যাঁ", no:"না", unsure:"নিশ্চিত নই",
   servingLabel:"বর্তমানে সশস্ত্র বাহিনীতে কর্মরত?",
   servingHint:"কর্মরতদের জন্য Army ও Navy-তে বয়সসীমা 18–23 বছর।",
-  s2Title:"শিক্ষাগত যোগ্যতা", s2Sub:"Mark sheet-এ যেমন আছে, ঠিক তেমনই বসান।",
+  s2Title:"শিক্ষাগত যোগ্যতা", s2Sub:"SSC আর HSC-র result mark sheet-এ যেমন আছে, ঠিক তেমনই বসান।",
   curriculumLabel:"শিক্ষাক্রম", national:"জাতীয় শিক্ষাক্রম (SSC/HSC)", englishMed:"English medium (O/A Level)",
   sscLabel:"SSC GPA", hscLabel:"HSC GPA", hscStatusLabel:"HSC ফলাফল",
   hscPassed:"প্রকাশিত হয়েছে", hscAppearing:"পরীক্ষার্থী / ফলাফল বাকি",
@@ -184,17 +212,17 @@ bn:{
   gradeAHint:"Air Force-এর GD(P), GD(N) ও technical branch-গুলোর জন্য এটি বাধ্যতামূলক।",
   englishTitle:"English medium-এর জন্য grade-ভিত্তিক শর্ত",
   englishBody:"O/A Level-এর ক্ষেত্রে GPA দিয়ে হিসাব হয় না — প্রতিটি বাহিনীর আলাদা grade শর্ত থাকে। Result-এ প্রতিটি বাহিনীর grade শর্ত দেখানো হবে এবং verdict হবে “যাচাই প্রয়োজন”, যাতে আপনি নিজের grade মিলিয়ে দেখতে পারেন।",
-  s3Title:"শারীরিক তথ্য", s3Sub:"পারলে ঠিকমতো মেপে নিন — উচ্চতা খালি পায়ে। Medical board-এ আবার মাপা হবে, আর সেটাই চূড়ান্ত।",
+  s3Title:"শারীরিক তথ্য", s3Sub:"পারলে ঠিকমতো মেপে নিন। Medical board-এ আবার মাপা হবে, আর সেটাই চূড়ান্ত।",
   heightLabel:"উচ্চতা", feet:"Feet", inch:"Inch", weightLabel:"ওজন (kg)",
-  chestNormalLabel:"বুকের মাপ — স্বাভাবিক (inch)", chestExpandedLabel:"বুকের মাপ — ফুলিয়ে (inch)",
+  chestNormalLabel:"বুকের মাপ — স্বাভাবিক (inch)", chestExpandedLabel:"বুকের মাপ — ফুলিয়ে (inch)", chestNormalHint:"স্বাভাবিকভাবে শ্বাস ছেড়ে, বুক না ফুলিয়ে মাপুন।", chestExpandedHint:"গভীর শ্বাস নিয়ে বুক যতটা পারেন ফুলিয়ে মাপুন। স্বাভাবিক মাপের চেয়ে কমপক্ষে 2 inch বেশি হতে হবে।",
   glassesLabel:"চোখে চশমা লাগে?", eyesightLabel:"চশমা পরে দৃষ্টিশক্তি",
   eyeCorrected:"চশমা পরে 6/6", eyeWorse:"চশমা পরেও 6/6-এর কম", eyeUnknown:"জানি না",
   issbPrevLabel:"আগে ISSB থেকে screened out / rejected হয়েছেন?",
   issbNever:"কখনো না", issbOnce:"একবার", issbTwice:"দুইবার বা তার বেশি",
-  dismissedLabel:"সশস্ত্র বাহিনী / সরকারি চাকরি থেকে বরখাস্ত, বা appeal medical board-এ অযোগ্য ঘোষিত হয়েছেন?",
-  back:"পেছনে", next:"পরের ধাপ", reset:"Reset", checkBtn:"Eligibility check করুন",
+  dismissedLabel:"কখনো বরখাস্ত, বা appeal medical board-এ অযোগ্য ঘোষিত হয়েছেন?",
+  back:"← পেছনে", next:"পরের ধাপ →", reset:"সব মুছুন", checkBtn:"আমার result দেখুন", stickyCheck:"Eligibility check করুন",
   staleNote:"আপনি তথ্য বদলেছেন — নতুন result পেতে আবার check করুন।",
-  copyResult:"Result copy করুন", downloadResult:"Result save করুন (.txt)", editInputs:"তথ্য বদলান",
+  copyResult:"Result copy করুন", downloadResult:"Result save করুন (.txt)", editInputs:"তথ্য বদলে আবার check করুন",
   compareTitle:"তিন বাহিনীর শর্ত পাশাপাশি",
   compareSub:"বয়স, GPA, উচ্চতা — পার্থক্যগুলো এক জায়গায়। বিস্তারিত শর্তের জন্য official circular-ই চূড়ান্ত, এটা শুধু মিলিয়ে দেখার জন্য।",
   cmpCriterion:"শর্ত",
@@ -206,19 +234,47 @@ bn:{
   footerLine:"CadetCheck BD — ISSB eligibility checker, বাংলাদেশের officer cadet প্রার্থীদের জন্য।", footerChecked:"Criteria শেষ যাচাই: 16 Dec 2026",
   openBadge:"আবেদন চলছে", nextBadge:"পরের কোর্স", closedBadge:"বন্ধ",
   deadlineOn:"শেষ তারিখ {date}", daysLeft:"আর {n} দিন বাকি", lastDay:"আজই শেষ দিন",
-  closedOn:"আবেদন শেষ হয়েছে {date}; পরের কোর্সের standard শর্ত দেখানো হচ্ছে",
+  closedOn:"আবেদন শেষ {date} · পরের কোর্সের standard শর্তে check হবে",
   armyCourse:"BMA Long Course", navyCourse:"Officer Cadet 2027-B (2nd Group)", afCourse:"96 BAFA Course",
   armyMeta:"Officer Cadet — regular commission",
   navyMeta:"Executive, Engineering, Electrical ও Supply branch",
   afMeta:"GD(P), GD(N), Logistics/ATC/ADWC/Meteorology, Admin",
-  errStep:"চালিয়ে যেতে highlighted ঘরগুলো পূরণ করুন।",
-  errAll:"কিছু তথ্য বাকি আছে — প্রথমটিতে নিয়ে যাওয়া হয়েছে।",
+  errStep:"চালিয়ে যেতে highlighted ঘরটা পূরণ করুন।",
+  errAll:"একটা ঘরে সমস্যা আছে — সেটাতেই নিয়ে যাওয়া হয়েছে।",
+  errDob:"জন্ম তারিখটা দিন — SSC সার্টিফিকেটে যেমন আছে, হুবহু তেমন।",
+  errGender:"লিঙ্গ বেছে নিন — পুরুষ ও নারীর উচ্চতা আর বুকের মাপের শর্ত আলাদা।",
+  errMarital:"বৈবাহিক অবস্থা বেছে নিন।",
+  errCitizen:"বাংলাদেশের নাগরিক কিনা, সেটা জানান।",
+  errServing:"বর্তমানে সশস্ত্র বাহিনীতে কর্মরত কিনা, সেটা জানান।",
+  errSsc:"SSC GPA বসান, 0 থেকে 5-এর মধ্যে — যেমন 4.83।",
+  errHsc:"HSC GPA বসান, 0 থেকে 5-এর মধ্যে — ফলাফল বাকি থাকলে উপরে সেটা বেছে নিন।",
+  errGroup:"HSC-র বিভাগ বেছে নিন (বিজ্ঞান, মানবিক বা ব্যবসায় শিক্ষা)।",
+  errPhysMath:"SSC ও HSC দুটোতেই Physics ও Maths ছিল কিনা, সেটা জানান।",
+  errGradeA:"Physics ও Maths-এর grade-এর কথা জানান — মনে না থাকলে “নিশ্চিত নই” বেছে নিন।",
+  errHeight:"উচ্চতা বসান — feet আর inch-এ, অথবা cm বেছে নিয়ে।",
+  errWeight:"ওজন বসান, kg-তে।",
+  errChestNormal:"বুকের স্বাভাবিক মাপ বসান, inch-এ।",
+  errChestExpanded:"বুক ফুলিয়ে মাপটা বসান, inch-এ।",
+  errChestOrder:"ফুলিয়ে মাপ স্বাভাবিক মাপের চেয়ে কম হতে পারে না — দুটো সংখ্যা আবার দেখুন।",
+  errGlasses:"চোখে চশমা লাগে কিনা, সেটা জানান।",
+  errEyesight:"চশমা পরে দৃষ্টিশক্তি বেছে নিন — নিশ্চিত না হলে “জানি না” বেছে নিন।",
+  errIssbPrev:"আগে ISSB থেকে screened out / rejected হয়েছেন কিনা, সেটা জানান।",
+  errDismissed:"বরখাস্তের প্রশ্নটার উত্তর দিন — কখনো না হয়ে থাকলে “না” বেছে নিন।",
+  stPass:"ঠিক আছে", stFail:"ঘাটতি", stWarn:"যাচাই বাকি", stInfo:"তথ্য",
+  maritalHint:"তিন বাহিনীতেই প্রার্থীকে অবিবাহিত হতে হয়।",
+  gpaHint:"Mark sheet-এ যেমন আছে, 0 থেকে 5-এর মধ্যে বসান।",
+  hscStatusHint:"ফলাফল বাকি থাকলে সেটাই বেছে নিন — GPA ছাড়াই বাকি শর্ত check হবে।",
+  groupHint:"HSC-তে যে বিভাগে পড়েছেন, সেটা বেছে নিন।",
+  heightHint:"খালি পায়ে, দেয়ালের সঙ্গে সোজা হয়ে দাঁড়িয়ে মাপুন।",
+  weightHint:"বাসার scale-এ মাপা ওজনই চলবে।",
+  eyesightHint:"নিশ্চিত না হলে “জানি না” বেছে নিন — result-এ বলে দেওয়া হবে কী যাচাই করতে হবে।",
+  issbPrevHint:"আগে কখনো ISSB-তে না গিয়ে থাকলে “কখনো না” বেছে নিন।",
   copied:"Result copy হয়েছে", copyFailed:"Copy হয়নি — Save ব্যবহার করুন",
-  summaryEligible:"তিন বাহিনীর মধ্যে {n}টিতে eligible",
-  summaryNone:"এই মুহূর্তে কোনো বাহিনীতেই eligible নন",
-  summarySub:"{e}টি eligible · {v}টি যাচাই বাকি · {x}টি not eligible। সিদ্ধান্ত নেওয়ার আগে প্রতিটি বাহিনীর card পড়ুন — আর মনে রাখুন, শেষ কথা circular আর medical board-এরই।",
-  verdictEligible:"Eligible", verdictNot:"Not eligible", verdictVerify:"যাচাই প্রয়োজন",
-  applyBtn:"Official portal", applyNext:"Official portal (পরের কোর্স)",
+  summaryEligible:"তিন বাহিনীর মধ্যে {n}টিতে আবেদন করতে পারবেন",
+  summaryNone:"এখন কোনো বাহিনীতেই আবেদন করা যাবে না",
+  summarySub:"{e}টিতে eligible · {v}টিতে যাচাই বাকি · {x}টিতে এখন হবে না। সিদ্ধান্ত নেওয়ার আগে প্রতিটি বাহিনীর card পড়ুন — আর মনে রাখুন, শেষ কথা circular আর medical board-এরই।",
+  verdictEligible:"Eligible — আবেদন করতে পারবেন", verdictNot:"এখন আবেদন করা যাবে না", verdictVerify:"একটা বিষয় যাচাই বাকি",
+  applyBtn:"Official site-এ আবেদন করুন", applyNext:"Official site দেখুন (পরের কোর্স)",
   critAge:"বয়স", critCitizen:"নাগরিকত্ব ও বৈবাহিক অবস্থা", critEducation:"শিক্ষা",
   critHeight:"উচ্চতা", critWeight:"ওজন", critChest:"বুকের মাপ", critEyes:"দৃষ্টিশক্তি", critHistory:"ISSB / চাকরির ইতিহাস",
   ageOn:"{date} (cutoff) তারিখে বয়স: {age}। প্রয়োজন: {range}।",
@@ -291,7 +347,7 @@ bn:{
   cmpArmyDeadline:"পরের কোর্স (98th শেষ 21 Nov 2026)",
   cmpNavyDeadline:"7 Jan 2027",
   cmpAfDeadline:"6 Apr 2027",
-  adviceEligible:"কাগজে-কলমে প্রকাশিত সব শর্তই আপনার পূরণ হচ্ছে। শেষ তারিখের আগেই আবেদন করুন, তারপর লিখিত পরীক্ষা আর ISSB-র প্রস্তুতিতে মন দিন — শুধু eligible হলেই select হওয়া যায় না।",
+  adviceEligible:"প্রকাশিত সব শর্তই আপনার পূরণ হচ্ছে। শেষ তারিখের আগেই নিচের official site থেকে আবেদন করুন, তারপর লিখিত পরীক্ষা আর ISSB-র প্রস্তুতি নিন।",
   adviceVerify:"আপনি কাছাকাছি আছেন, তবে উপরের একটা বিষয় circular দিয়ে নিশ্চিত না করে ফি দেবেন না। আগে ওই একটা point যাচাই করুন।",
   adviceNot:"নিচে চিহ্নিত শর্তটার কারণে এই কোর্সে আপনার আবেদন হবে না। অন্য কোনো বাহিনীতে eligible দেখালে, এটার আশায় বসে না থেকে সেখানেই চেষ্টা দিন।",
   armyAssumed:"Army-র পরের কোর্স এখনো ঘোষণা হয়নি। এখানে বয়স হিসাব করা হয়েছে {date} তারিখে যোগদান ধরে — আসল তারিখ বদলালে সীমার কাছাকাছি বয়সের verdict-ও বদলে যেতে পারে।",
@@ -372,25 +428,33 @@ function deadlineLine(force){
   if(d===0) return base+" · "+t("lastDay");
   return base;
 }
+function deadlineParts(force){
+  if(force.id==="army") return {main:t("closedOn",{date:fmtDate(force.closedDate)}), chip:null, chipCls:""};
+  var d=daysUntil(force.deadline);
+  var main=t("deadlineOn",{date:fmtDate(force.deadline)});
+  if(d>0) return {main:main, chip:t("daysLeft",{n:d}), chipCls:""};
+  if(d===0) return {main:main, chip:t("lastDay"), chipCls:""};
+  return {main:main, chip:t("closedBadge"), chipCls:" days-chip-closed"};
+}
 function renderForceCards(){
   $("forceCards").innerHTML = FORCES.map(function(f){
     var b=badgeFor(f);
     /* keep a parenthetical like "(2nd Group)" on one line when the course
-       name wraps, and set the days-remaining apart from the deadline date */
+       name wraps; deadline date and days-remaining read as separate pieces */
     var course=esc(t(f.courseKey)).replace(/\(([^)]*)\)/,'<span class="nowrap">($1)</span>');
-    var parts=deadlineLine(f).split(" · ");
-    var deadline=esc(parts[0])+(parts.length>1
-      ? ' <span class="deadline-sep" aria-hidden="true">·</span> <span class="deadline-days">'+esc(parts.slice(1).join(" · "))+'</span>'
-      : '');
+    var dp=deadlineParts(f);
+    var deadline='<span>'+esc(dp.main)+'</span>'
+      +(dp.chip?'<span class="days-chip'+dp.chipCls+'">'+esc(dp.chip)+'</span>':"");
     return '<div class="notice-row force-'+f.id+'">'
       +'<span class="force-bar" aria-hidden="true"></span>'
-      +'<span class="force-name">'+f.name+'</span>'
+      +'<h3 class="force-name">'+f.name+'</h3>'
       +'<span class="force-course">'+course+'</span>'
       +'<span class="badge '+b.cls+'">'+esc(b.text)+'</span>'
       +'<div class="notice-meta"><p class="notice-branch">'+esc(t(f.metaKey))+'</p>'
       +'<p class="notice-deadline">'+deadline+'</p>'
       +'<a class="notice-link" href="'+f.portal+'" target="_blank" rel="noopener">'
-      +esc(f.portal.replace("https://",""))+'<span class="link-arrow" aria-hidden="true">↗</span></a></div>'
+      +'<span class="notice-link-label">'+esc(t("officialSite"))+' <span class="link-arrow" aria-hidden="true">↗</span></span>'
+      +'<span class="notice-link-domain">'+esc(f.portal.replace("https://",""))+'</span></a></div>'
       +'</div>';
   }).join("");
 }
@@ -427,7 +491,7 @@ function syncConditionals(){
   $("unitFt").setAttribute("aria-pressed",heightUnit==="ft"?"true":"false");
   $("unitCm").setAttribute("aria-pressed",heightUnit==="cm"?"true":"false");
 }
-function goStep(n){
+function goStep(n,focusTitle){
   currentStep=n;
   document.querySelectorAll(".step-panel").forEach(function(p){
     p.classList.toggle("active",Number(p.getAttribute("data-step"))===n);
@@ -436,11 +500,13 @@ function goStep(n){
     var s=Number(b.getAttribute("data-step-btn"));
     b.classList.toggle("current",s===n);
     b.classList.toggle("done",s<n);
+    if(s===n) b.setAttribute("aria-current","step"); else b.removeAttribute("aria-current");
   });
   $("backBtn").classList.toggle("hidden",n===1);
   $("nextBtn").classList.toggle("hidden",n===3);
   $("checkBtn").classList.toggle("hidden",n!==3);
   $("formError").classList.remove("show");
+  if(focusTitle){ var tEl=$("stepTitle"+n); if(tEl) tEl.focus({preventScroll:true}); }
 }
 function markInvalid(id,bad){
   var el=$(id); if(el) el.setAttribute("aria-invalid",bad?"true":"false");
@@ -450,49 +516,57 @@ function markSegInvalid(name,bad){
   if(el) el.classList.toggle("invalid",bad);
 }
 function numVal(id){ var v=parseFloat($(id).value); return isNaN(v)?null:v; }
+var firstErrorMsg="";
 function validateStep(step){
   var ok=true;
-  function need(cond,mark){ if(!cond) ok=false; mark(!cond); }
+  function need(cond,mark,errKey){
+    if(!cond){ ok=false; if(!firstErrorMsg) firstErrorMsg=t(errKey); }
+    mark(!cond);
+  }
   if(step===1){
     var dob=$("dob").value;
-    need(!!dob && !isNaN(Date.parse(dob)),function(b){markInvalid("dob",b);});
-    need(!!radioVal("gender"),function(b){markSegInvalid("gender",b);});
-    need(!!$("marital").value,function(b){markInvalid("marital",b);});
-    need(!!radioVal("citizen"),function(b){markSegInvalid("citizen",b);});
-    need(!!radioVal("serving"),function(b){markSegInvalid("serving",b);});
+    need(!!dob && !isNaN(Date.parse(dob)),function(b){markInvalid("dob",b);},"errDob");
+    need(!!radioVal("gender"),function(b){markSegInvalid("gender",b);},"errGender");
+    need(!!$("marital").value,function(b){markInvalid("marital",b);},"errMarital");
+    need(!!radioVal("citizen"),function(b){markSegInvalid("citizen",b);},"errCitizen");
+    need(!!radioVal("serving"),function(b){markSegInvalid("serving",b);},"errServing");
   }
   if(step===2 && (radioVal("curriculum")||"national")==="national"){
     var ssc=numVal("sscGpa");
-    need(ssc!==null&&ssc>0&&ssc<=5,function(b){markInvalid("sscGpa",b);});
+    need(ssc!==null&&ssc>0&&ssc<=5,function(b){markInvalid("sscGpa",b);},"errSsc");
     if($("hscStatus").value==="passed"){
       var hsc=numVal("hscGpa");
-      need(hsc!==null&&hsc>0&&hsc<=5,function(b){markInvalid("hscGpa",b);});
+      need(hsc!==null&&hsc>0&&hsc<=5,function(b){markInvalid("hscGpa",b);},"errHsc");
     }
-    need(!!$("group").value,function(b){markInvalid("group",b);});
+    need(!!$("group").value,function(b){markInvalid("group",b);},"errGroup");
     if($("group").value==="science"){
-      need(!!radioVal("physMath"),function(b){markSegInvalid("physMath",b);});
-      need(!!radioVal("gradeA"),function(b){markSegInvalid("gradeA",b);});
+      need(!!radioVal("physMath"),function(b){markSegInvalid("physMath",b);},"errPhysMath");
+      need(!!radioVal("gradeA"),function(b){markSegInvalid("gradeA",b);},"errGradeA");
     }
   }
   if(step===3){
     if(heightUnit==="ft"){
       var ft=numVal("heightFt"), inch=numVal("heightIn");
-      need(ft!==null&&ft>=3&&ft<=7,function(b){markInvalid("heightFt",b);});
-      need(inch!==null&&inch>=0&&inch<12,function(b){markInvalid("heightIn",b);});
+      var heightOk=ft!==null&&ft>=3&&ft<=7&&Math.floor(ft)===ft&&inch!==null&&inch>=0&&inch<12;
+      need(heightOk,function(b){markInvalid("heightFt",b);},"errHeight");
+      markInvalid("heightIn",!(inch!==null&&inch>=0&&inch<12));
     }else{
       var cm=numVal("heightCm");
-      need(cm!==null&&cm>=120&&cm<=220,function(b){markInvalid("heightCm",b);});
+      need(cm!==null&&cm>=120&&cm<=220,function(b){markInvalid("heightCm",b);},"errHeight");
     }
     var w=numVal("weight");
-    need(w!==null&&w>=30&&w<=150,function(b){markInvalid("weight",b);});
+    need(w!==null&&w>=30&&w<=150,function(b){markInvalid("weight",b);},"errWeight");
     var cn=numVal("chestNormal"), ce=numVal("chestExpanded");
-    need(cn!==null&&cn>=20&&cn<=50,function(b){markInvalid("chestNormal",b);});
-    need(ce!==null&&ce>=20&&ce<=55&&(cn===null||ce>=cn),function(b){markInvalid("chestExpanded",b);});
-    need(!!radioVal("glasses"),function(b){markSegInvalid("glasses",b);});
+    need(cn!==null&&cn>=20&&cn<=50,function(b){markInvalid("chestNormal",b);},"errChestNormal");
+    var ceInRange=ce!==null&&ce>=20&&ce<=55;
+    var ceOrder=ceInRange&&(cn===null||ce>=cn);
+    need(ceOrder,function(b){markInvalid("chestExpanded",b);},
+         ceInRange&&cn!==null&&ce<cn?"errChestOrder":"errChestExpanded");
+    need(!!radioVal("glasses"),function(b){markSegInvalid("glasses",b);},"errGlasses");
     if(radioVal("glasses")==="yes")
-      need(!!$("eyesight").value,function(b){markInvalid("eyesight",b);});
-    need(!!$("issbPrev").value,function(b){markInvalid("issbPrev",b);});
-    need(!!radioVal("dismissed"),function(b){markSegInvalid("dismissed",b);});
+      need(!!$("eyesight").value,function(b){markInvalid("eyesight",b);},"errEyesight");
+    need(!!$("issbPrev").value,function(b){markInvalid("issbPrev",b);},"errIssbPrev");
+    need(!!radioVal("dismissed"),function(b){markSegInvalid("dismissed",b);},"errDismissed");
   }
   return ok;
 }
@@ -754,13 +828,15 @@ function renderResults(results){
   $("resultGrid").innerHTML = results.map(function(r){
     var f=r.force, b=badgeFor(f);
     var items=r.criteria.map(function(c){
-      return '<li><span class="status-ic st-'+c.status+'">'+STATUS_ICON[c.status]+'</span>'
+      return '<li><span class="status-ic st-'+c.status+'" role="img" aria-label="'
+        +esc(t(c.status==="pass"?"stPass":c.status==="fail"?"stFail":c.status==="info"?"stInfo":"stWarn"))+'">'
+        +STATUS_ICON[c.status]+'</span>'
         +'<span><span class="crit-label">'+esc(c.label)+'</span><br />'
         +'<span class="crit-detail">'+c.detail+'</span></span></li>';
     }).join("");
     var adviceKey=r.verdict==="eligible"?"adviceEligible":r.verdict==="not"?"adviceNot":"adviceVerify";
     return '<article class="result-card force-'+f.id+'">'
-      +'<div class="result-head"><span class="force-name">'+f.name+'</span>'
+      +'<div class="result-head"><h3 class="force-name">'+f.name+'</h3>'
       +'<span class="force-course">'+esc(t(f.courseKey))+'</span>'
       +'<span class="badge '+b.cls+'">'+esc(b.text)+'</span></div>'
       +'<p class="deadline-line">'+esc(deadlineLine(f))+'</p>'
@@ -782,10 +858,11 @@ function focusFirstInvalid(){
   if(el) setTimeout(function(){ el.focus({preventScroll:true}); el.scrollIntoView({behavior:"smooth",block:"center"}); },60);
 }
 function runCheck(scroll){
+  firstErrorMsg="";
   for(var s=1;s<=3;s++){
     if(!validateStep(s)){
       goStep(s);
-      var err=$("formError"); err.textContent=t("errAll"); err.classList.add("show");
+      var err=$("formError"); err.textContent=firstErrorMsg||t("errAll"); err.classList.add("show");
       focusFirstInvalid();
       return false;
     }
@@ -793,7 +870,10 @@ function runCheck(scroll){
   lastInput=readInput();
   lastResults=evaluate(lastInput);
   renderResults(lastResults);
-  if(scroll!==false) $("results").scrollIntoView({behavior:"smooth",block:"start"});
+  if(scroll!==false){
+    $("results").scrollIntoView({behavior:"smooth",block:"start"});
+    setTimeout(function(){ $("summaryTitle").focus({preventScroll:true}); },450);
+  }
   return true;
 }
 function resultText(){
@@ -851,25 +931,27 @@ $("checkForm").addEventListener("input",function(){
   if(lastResults) $("staleNote").classList.add("show");
 });
 $("nextBtn").addEventListener("click",function(){
-  if(validateStep(currentStep)) goStep(Math.min(3,currentStep+1));
+  firstErrorMsg="";
+  if(validateStep(currentStep)) goStep(Math.min(3,currentStep+1),true);
   else{
-    var err=$("formError"); err.textContent=t("errStep"); err.classList.add("show");
+    var err=$("formError"); err.textContent=firstErrorMsg||t("errStep"); err.classList.add("show");
     focusFirstInvalid();
   }
 });
-$("backBtn").addEventListener("click",function(){ goStep(Math.max(1,currentStep-1)); });
+$("backBtn").addEventListener("click",function(){ goStep(Math.max(1,currentStep-1),true); });
 document.querySelectorAll("[data-step-btn]").forEach(function(b){
   b.addEventListener("click",function(){
     var target=Number(b.getAttribute("data-step-btn"));
-    if(target<=currentStep){ goStep(target); return; }
+    if(target<=currentStep){ goStep(target,true); return; }
+    firstErrorMsg="";
     for(var s=currentStep;s<target;s++){
       if(!validateStep(s)){
         goStep(s);
-        var err=$("formError"); err.textContent=t("errStep"); err.classList.add("show");
+        var err=$("formError"); err.textContent=firstErrorMsg||t("errStep"); err.classList.add("show");
         return;
       }
     }
-    goStep(target);
+    goStep(target,true);
   });
 });
 $("checkForm").addEventListener("submit",function(ev){ ev.preventDefault(); runCheck(true); });
@@ -953,6 +1035,19 @@ $("downloadBtn").addEventListener("click",function(){
   setTimeout(function(){ URL.revokeObjectURL(url); },1000);
 });
 
+/* sticky mobile action: only when neither the form nor the result is on
+   screen, so it never duplicates the button already in front of the user */
+(function(){
+  var bar=document.querySelector(".sticky-bar");
+  if(!bar || !("IntersectionObserver" in window)) return;
+  var visible={checker:false,results:false};
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ visible[en.target.id]=en.isIntersecting; });
+    bar.classList.toggle("bar-hidden",visible.checker||visible.results);
+  },{threshold:0.12});
+  io.observe($("checker")); io.observe($("results"));
+})();
+
 /* init */
 syncConditionals();
 goStep(1);
@@ -960,27 +1055,22 @@ var savedLang="bn";
 try{ savedLang=localStorage.getItem("cadetcheck-lang")==="en"?"en":"bn"; }catch(e){}
 applyLanguage(savedLang);
 "use strict";
-/* Light premium 3D: pointer tilt, hero parallax, scroll reveals.
-   Fine-pointer + motion-safe only; touch keeps press feedback from CSS. */
+/* Calm premium depth: ONLY the hero notice board leans, on ONE axis
+   (rotateY, max 1.8deg), damped with requestAnimationFrame lerp so it
+   never jitters. Everything else is still. Fine-pointer desktop only;
+   touch and reduced-motion get no tilt at all. */
 (function(){
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   var fine = window.matchMedia("(hover: hover) and (pointer: fine)");
 
-  /* masthead depth on scroll */
+  /* masthead shadow on scroll — the only scroll-driven change */
   var nav = document.querySelector(".nav");
-  var hero = document.querySelector(".hero");
   var ticking = false;
   function onScroll(){
     if(ticking) return; ticking = true;
     requestAnimationFrame(function(){
       ticking = false;
       if(nav) nav.classList.toggle("scrolled", window.scrollY > 8);
-      if(hero && fine.matches && !reduced.matches && window.innerWidth > 980){
-        var top = hero.getBoundingClientRect().top;
-        var shift = Math.max(0, Math.min(14, -top * 0.045));
-        hero.style.setProperty("--hero-shift", shift.toFixed(1) + "px");
-        hero.style.setProperty("--notice-shift", (-shift * 0.55).toFixed(1) + "px");
-      }
     });
   }
   window.addEventListener("scroll", onScroll, {passive:true});
@@ -988,8 +1078,7 @@ applyLanguage(savedLang);
 
   if(reduced.matches) return;
 
-  /* scroll reveals — sec heads, compare panel, trust cards, footer.
-     The form card is deliberately excluded so inputs never move. */
+  /* scroll reveals — once only, short and calm, never replay */
   if("IntersectionObserver" in window){
     document.documentElement.classList.add("js-reveal");
     var targets = document.querySelectorAll(
@@ -999,15 +1088,14 @@ applyLanguage(savedLang);
         if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
       });
     }, {threshold:0.08, rootMargin:"0px 0px -4% 0px"});
-    targets.forEach(function(el, i){
+    targets.forEach(function(el){
       el.classList.add("reveal");
       if(el.classList.contains("trust-card")){
         var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
-        el.style.setProperty("--d", (idx * 0.09) + "s");
+        el.style.setProperty("--d", (idx * 0.07) + "s");
       }
       io.observe(el);
     });
-    /* safety: never leave content hidden */
     setTimeout(function(){
       targets.forEach(function(el){ el.classList.add("in"); });
     }, 4000);
@@ -1015,34 +1103,50 @@ applyLanguage(savedLang);
 
   if(!fine.matches) return;
 
-  /* gentle pointer tilt: notice board ~3.5deg, cards ~2.5deg */
-  var current = null, raf = 0, lastEvent = null;
-  function applyTilt(){
+  /* one-axis damped lean for the notice board only */
+  var notice = document.querySelector(".notice");
+  if(!notice) return;
+  var MAX = 1.8;          /* degrees — gentle left-right lean */
+  var DEAD = 0.08;        /* deadzone around centre: perfectly straight */
+  var target = 0, current = 0, raf = 0, lastT = 0;
+
+  function frame(t){
     raf = 0;
-    if(!current || !lastEvent) return;
-    var r = current.getBoundingClientRect();
-    if(!r.width || !r.height) return;
-    var x = (lastEvent.clientX - r.left) / r.width - 0.5;
-    var y = (lastEvent.clientY - r.top) / r.height - 0.5;
-    var max = current.classList.contains("notice") ? 7 : 5;
-    current.style.setProperty("--ry", (x * max).toFixed(2) + "deg");
-    current.style.setProperty("--rx", (-y * max).toFixed(2) + "deg");
+    var dt = lastT ? Math.min(50, t - lastT) : 16;
+    lastT = t;
+    var k = 1 - Math.exp(-dt / 110);       /* smooth damping, frame-rate independent */
+    current += (target - current) * k;
+    if(Math.abs(target - current) < 0.005){
+      current = target;
+      notice.style.setProperty("--ry", current.toFixed(3) + "deg");
+      lastT = 0;
+      if(current === 0) notice.classList.remove("tilting");
+      return;                              /* settled: stop the loop, sit straight */
+    }
+    notice.style.setProperty("--ry", current.toFixed(3) + "deg");
+    raf = requestAnimationFrame(frame);
   }
-  function reset(el){
-    if(!el) return;
-    el.classList.remove("tilting");
-    el.style.setProperty("--rx", "0deg");
-    el.style.setProperty("--ry", "0deg");
+  function kick(){
+    if(!raf){ lastT = 0; raf = requestAnimationFrame(frame); }
+  }
+  function setTarget(v){
+    if(v === target) return;
+    target = v;
+    if(target !== 0) notice.classList.add("tilting");
+    kick();
   }
   document.addEventListener("pointermove", function(ev){
     if(ev.pointerType && ev.pointerType !== "mouse" && ev.pointerType !== "pen") return;
-    var el = ev.target && ev.target.closest
-      ? ev.target.closest(".notice, .result-card, .trust-card") : null;
-    if(el !== current){ reset(current); current = el; if(current) current.classList.add("tilting"); }
-    if(!current) return;
-    lastEvent = ev;
-    if(!raf) raf = requestAnimationFrame(applyTilt);
+    var over = ev.target && ev.target.closest && ev.target.closest(".notice") === notice;
+    if(!over){ setTarget(0); return; }
+    var r = notice.getBoundingClientRect();
+    if(!r.width){ setTarget(0); return; }
+    var x = (ev.clientX - r.left) / r.width - 0.5;   /* -0.5 .. 0.5 */
+    var ax = Math.abs(x);
+    if(ax < DEAD){ setTarget(0); return; }
+    var scaled = (ax - DEAD) / (0.5 - DEAD);          /* 0 at deadzone edge, 1 at card edge */
+    setTarget(Math.sign(x) * Math.min(1, scaled) * MAX);
   }, {passive:true});
-  document.addEventListener("pointerleave", function(){ reset(current); current = null; });
-  window.addEventListener("blur", function(){ reset(current); current = null; });
+  document.addEventListener("pointerleave", function(){ setTarget(0); });
+  window.addEventListener("blur", function(){ setTarget(0); });
 })();
