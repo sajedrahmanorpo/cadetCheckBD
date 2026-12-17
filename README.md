@@ -53,7 +53,8 @@ course, so a new circular means updating the numbers and dates in one place.
 
 ## Run locally
 
-No build step — it is a single self-contained page.
+No build step — plain static files (`index.html`, `assets/style.css`,
+`assets/app.js`).
 
 ```bash
 git clone https://github.com/sajedrahmanorpo/cadetCheckBD.git
@@ -67,8 +68,10 @@ Or simply open `index.html` in a browser.
 ## Tech
 
 Semantic HTML, modern CSS with design tokens (Bangladesh-defence palette:
-khaki paper, army olive, navy, steel blue, brass), and vanilla JavaScript with
-the eligibility rules kept separate from the verdict logic. Hind Siliguri for
+khaki paper, army olive, navy, steel blue, brass), light premium 3D depth
+(layered paper notice board, gentle pointer tilt, press feedback — transform
+only, reduced-motion respected), and vanilla JavaScript with the eligibility
+rules kept separate from the verdict logic. Hind Siliguri for
 Bangla, Plus Jakarta Sans / Newsreader / IBM Plex Mono for English and numbers.
 Deployed on [Vercel](https://cadetcheck-bd.vercel.app/).
 
